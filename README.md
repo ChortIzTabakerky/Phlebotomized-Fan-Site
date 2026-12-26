@@ -1,14 +1,3 @@
-1. Тема: Фансайт гурту; назва: Phlebotomized Fan Site
-2. Для небагатьох фанатів гурту, а також для тих хто хоче послухати щось нове (прочитати)
-3. Home: Покликання на інші сторінки та вибраний альбом; 
-About: Опис гурту та поділ на періоди; 
-Discography: Дискографія по порядку + один трек із кожного альбому для ознайомлення
-Members: Відомості про учасників групи "золотого складу"
-Streaming: Покликання на стрімінги та сайти-архіви (Rym, MA)
-Links: Інші покликання пов'язані з гуртом (Офіційний сайт, фейсбук, лейбл, тощо)
-4. Палітра:  #6c8e96, #005395, #0964a7, #cf9d27, 
-#dfac3b, #ff9700
-5. [Steam](https://store.steampowered.com/) (референс іде на сторінку що каже користовачу що він покидає сайт, у мене це реалізовано через модальне вікно)
-    [Youtube](https://www.youtube.com/) (якщо натиснути на лого користувача повертає на головну сторінку)
-6. Темна/світла тема, JSON-LD та Модальні вікна (мені вони більше всього візуально імпонують)
-# Phlebotomized-Fan-Site
+### This is a Fan Website project dedicated to a somewhat obscure Dutch Avant-garde Death metal band "Phlebotomized"
+
+## This is my first ever project in which I've ever put effort into so here's that 
